@@ -7,18 +7,7 @@ public class HelloApp {
         if (args.length == 0) {
             name = "World";
         } else {
-
-            StringBuilder nameBuilder = new StringBuilder();
-
-            for (String n : args) {
-                nameBuilder.append(n).append(", ");
-            }
-
-            if (nameBuilder.length() > 0) {
-                name = nameBuilder.substring(0, nameBuilder.length() - 2);
-            } else {
-                name = "World";
-            }
+            name = String.join(", ", args);
         }
 
         System.out.println("Hello, " + name + "!");
